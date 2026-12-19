@@ -1,6 +1,7 @@
 # MORTE THE FAMILIAR
 
 ### The skull. The legend. The brains of this operation. Obviously.
+### A genuine, full-featured familiar for EVERY class, kit, and race.
 
 Well, well, well! Look what the cat dragged in.
 
@@ -10,15 +11,68 @@ What? You were expecting some cute little hamster? A rabbit? Perhaps a miniature
 
 Oh, don't be ridiculous, Chief. I've eaten better familiars than those for breakfast. Literally. I already ate them.
 
+## A FAMILIAR FOR EVERYONE (YES, EVERY CLASS, KIT & RACE!)
+
+Unlike those snobbish Faerûn hedge-wizards who think only robed bookworms deserve a familiar, I don't discriminate. Fighter? Paladin? Sneaky Thief? 
+Screaming Barbarian? Bare-knuckle Monk? Holy Cleric? Ranger? Bard? I don't care what class, kit, race, or alignment you are. If you've got the lungs to blow a horn, you get the skull.
+
 And if keeping me around costs you a point of Constitution, try not to look so tragic, Chief. There is always **Power Word: Quickload**. Every great adventurer should know when to use it.
 
-One more thing: if I feel a little overpowered out there on the battlefield... that's because I am, Chief. I was built with solo runs in mind. 
+One more thing: if I feel a little overpowered out there on the battlefield... that's because I am, Chief. I was built with solo runs in mind.
 
 If you insist on dragging five other loudmouths along with us, well... try not to let them feel too inadequate.
 
 Now, enough about your questionable life choices. Let's talk about ME!
 
-## GETTING MORTE: THE HORN OF THE PLANES
+# COMPATIBILITY
+
+I can accompany you on a number of great adventures:
+
+## Game Compatibility
+
+- Baldur's Gate: Enhanced Edition
+- Siege of Dragonspear
+- Baldur's Gate II: Enhanced Edition
+- Throne of Bhaal
+- Icewind Dale: Enhanced Edition
+- EET
+
+Naturally, I'm the best part of every one.
+
+- Classic Baldur versions are not tested.
+
+## Spell Mod Compatibility
+
+Morte comes with his own custom spell repertoire and progression.
+
+- Spell mods that simply add new spells are generally compatible.
+- Mods that revise, replace, or alter existing spells, spell resources, class abilities, or spell progression may conflict with Morte's abilities.
+- Major spell revisions should be installed before Morte.
+
+## Familiar Mod Compatibility
+
+Morte uses the game's familiar system, including familiar registration and its associated mechanics.
+
+- Mods that alter, replace, upgrade, or expand the familiar system may conflict with Morte or overwrite some of his functionality.
+- Installing multiple familiar overhauls together is not recommended unless compatibility has been confirmed.
+- Install major familiar-system modifications before Morte.
+
+For troubleshooting, include your WeiDU installation log when reporting compatibility problems.
+
+# INSTALLATION
+
+Right, Chief. Getting me into your game is easy. Even you should manage it.
+
+1. Extract the mod into your game's installation directory.
+2. Run `setup-b-morte.exe`.
+3. Follow the installer instructions. Try not to panic if you see a wall of text.
+4. Start your adventure and bring me along. I'll handle the brains; you handle the walking.
+
+And do try not to get me killed.
+
+Again.
+
+# GETTING MORTE: THE HORN OF THE PLANES
 
 So, you want the greatest familiar in existence at your side? Excellent choice, Chief. I knew you had potential.
 
@@ -26,11 +80,10 @@ The **Horn of the Planes** is your one-time ticket to my magnificent presence. Y
 
 Well, floating.
 
-Once I've answered the call, the horn has done its job. No need to keep blowing it like some lovesick bard. If you want to pack me away or bring me back out, just use my Talk option.
+Once I've answered the call, the horn has done its job. No need to keep blowing it like some lovesick bard. 
+If you want me to disappear for a while or come back out, just have a word with me. I do enjoy the occasional conversation, after all.
 
-A proper introduction, not a lifetime subscription to brass instruments.
-
-## WHAT DO YOU GET?
+# WHAT DO YOU GET?
 
 Oh, where to begin? Try to keep up, Chief.
 
@@ -45,21 +98,18 @@ Oh, where to begin? Try to keep up, Chief.
 Don't ask what goes into them. The recipe is a closely guarded secret. Mostly because I forgot it.
 - **Play Dead.** Sometimes discretion really is the better part of valour. When things get ugly, I put on quite a convincing death scene, 
 stay out of trouble until the fighting is over, then get back up. Ta-da! Try not to applaud too loudly.
-- **A Proper Familiar.** I am registered as your familiar, Chief. Not some ordinary hired sword with delusions of grandeur. 
-I've got my own spells, skills, tricks, and plenty of opinions. You're getting a whole lot of skull for your money.
 
 And naturally, you get ME. Did I mention that already?
 
-## A WORD ABOUT MY POTIONS
+# A WORD ABOUT MY POTIONS
 
-### Planar Hangover Remedy
+## Planar Hangover Remedy
 
 Even a legendary floating skull such as myself occasionally requires a little maintenance. Between planar travel, gratuitous heroics, and having to keep YOU alive, things can get a little... exhausting.
 
 Fortunately, some genius invented the Essence of Not Dying!
 
 I keep the bottle handy for when I'm looking a little worse for wear. Don't expect a thank-you when you make me drink it, Chief. 
-
 I'll complain about the taste, question your medical qualifications, and insist I was perfectly fine before you started poking around.
 
 I'll still drink it.
@@ -68,7 +118,7 @@ Probably.
 
 Restores 25 HP. Recharges after rest.
 
-## FOR THE CURIOUS
+# FOR THE CURIOUS
 
 Oh, you're still reading? Wonderful. A little curiosity is a sign of intelligence, Chief. A little too much curiosity is how people end up cursed, dismembered, or owing money to a wizard.
 
@@ -246,39 +296,7 @@ This gift provides plenty of time to do exactly that.
 
 Whether the recipients appreciate the opportunity is another matter.
 
-## INSTALLATION
-
-Right, Chief. Getting me into your game is easy. Even you should manage it.
-
-1. Extract the mod into your game's installation directory.
-2. Run `setup-b-morte.exe`.
-3. Follow the installer instructions. Try not to panic if you see a wall of text.
-4. Start your adventure and bring me along. I'll handle the brains; you handle the walking.
-
-And do try not to get me killed.
-
-Again.
-
-## COMPATIBILITY
-
-I can accompany you on a number of Infinity Engine adventures, provided the game supports the familiar features I require.
-
-- Baldur's Gate: Enhanced Edition
-- Siege of Dragonspear
-- Baldur's Gate II: Enhanced Edition
-- Throne of Bhaal
-- Icewind Dale: Enhanced Edition
-- Other compatible Infinity Engine installations may be possible, depending on their familiar system and mod setup.
-
-**Planescape: Torment is not supported.**
-
-Don't look at me like that, Chief. Even I have my limits.
-
-One familiar. Many adventures.
-
-Naturally, I'm the best part of every one.
-
-## CREDITS
+# CREDITS
 
 The clever people responsible for bringing my magnificent self into your game are **MeToLee & MrEyes**.
 
@@ -290,7 +308,7 @@ This is a fan-made mod. Planescape: Torment and the Baldur's Gate games belong t
 
 Even a legend like me has to respect the paperwork.
 
-## ADIOS!
+# ADIOS!
 
 Right then, Chief. Enough reading.
 
