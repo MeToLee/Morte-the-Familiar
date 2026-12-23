@@ -1,4 +1,8 @@
+
+
 # MORTE THE FAMILIAR
+
+----- Updated to v1.1 with companion banters, expanded story and encounter dialogues, a dialogue portrait, and smoother pacing to breathe more (un)life into Morte. -----
 
 ### The skull. The legend. The brains of this operation. Obviously.
 ### A genuine, full-featured familiar for EVERY class, kit, and race.
@@ -41,21 +45,10 @@ Naturally, I'm the best part of every one.
 
 - Classic Baldur versions are not tested.
 
-## Spell Mod Compatibility
+## Mod Compatibility
 
-Morte comes with his own custom spell repertoire and progression.
-
-- Spell mods that simply add new spells are generally compatible.
-- Mods that revise, replace, or alter existing spells, spell resources, class abilities, or spell progression may conflict with Morte's abilities.
-- Major spell revisions should be installed before Morte.
-
-## Familiar Mod Compatibility
-
-Morte uses the game's familiar system, including familiar registration and its associated mechanics.
-
-- Mods that alter, replace, upgrade, or expand the familiar system may conflict with Morte or overwrite some of his functionality.
-- Installing multiple familiar overhauls together is not recommended unless compatibility has been confirmed.
-- Install major familiar-system modifications before Morte.
+Morte's abilities use custom standalone spells and scripted progression, so general spell, kit, or class-revision mods should not conflict with them.
+Mods that modify or replace Find Familiar (SPWI123.SPL / SPCL342.SPL) will conflict with Morte's familiar summoning—install Morte after them so his version takes precedence.
 
 For troubleshooting, include your WeiDU installation log when reporting compatibility problems.
 
