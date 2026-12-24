@@ -82,6 +82,7 @@ If you want me to disappear for a while or come back out, just have a word with 
 
 Oh, where to begin? Try to keep up, Chief.
 
+- **Automatic Leveling. As you hit experience milestones, Chief, I grow stronger right alongside you—picking up more HP, nastier spells and traps, slicker thieving skills, and sharper teeth without skimming a single drop of your XP. Call it a professional courtesy..
 - **The Incredible Adventures of... ME! Who Else?** My heroic exploits, daring escapes, and several events that have been wildly exaggerated. By other people. Obviously.
 - **Main-Story Advice.** Someone around here needs to know what's going on. Apparently, that's me.
 - **Companion Opinions.** I've met your travelling companions, Chief. Some of them are almost as interesting as I am. Almost.
