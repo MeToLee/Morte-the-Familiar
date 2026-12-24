@@ -1,8 +1,10 @@
-
-
 # MORTE THE FAMILIAR
 
------ Updated to v1.1 with companion banters, expanded story and encounter dialogues, a dialogue portrait, and smoother pacing to breathe more (un)life into Morte. -----
+----- v1.2: Well, well, well, Chief! Play Dead now means I stay dead, even when you send me scouting alone. Vampires can't drain a skull with no soul left to steal, 
+I'll tag along automatically when you say the word, and I've got a fresh batch of voiced wisecracks to make your travels slightly less miserable. You're welcome! -----
+
+----- v1.1: More banter with the gang, a bigger story, extra encounter chatter, my very own dialogue portrait, and pacing slow enough to let this old skull catch his breath. 
+Or whatever passes for breath around here. -----
 
 ### The skull. The legend. The brains of this operation. Obviously.
 ### A genuine, full-featured familiar for EVERY class, kit, and race.
