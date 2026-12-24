@@ -45,7 +45,7 @@ I can accompany you on a number of great adventures:
 
 Naturally, I'm the best part of every one.
 
-- Classic Baldur versions are not tested.
+- Classic versions are not tested.
 
 ## Mod Compatibility
 
