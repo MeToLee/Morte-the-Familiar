@@ -1,5 +1,10 @@
 # MORTE THE FAMILIAR
 
+----- v1.3: Fixed packed Morte being lost during the Spellhold Slayer scene (Special thanks to: Endarir.)
+Allowed re-summoning Morte if he is ever truly destroyed, while still preventing duplicates.
+Improved mod compatibility by patching Find Familiar in place (leaving rebuilt versions like WTP Familiars or SubtleD's Spell Tweaks untouched; the Horn still summons Morte) and preventing a second vanilla familiar from being summoned while Morte is out.
+Baked permanent Level Drain, Grease, Entangle, and Web immunities directly onto Morte (also applied to existing saves) -----
+
 ----- v1.2: Well, well, well, Chief! Play Dead now means I stay dead, even when you send me scouting alone. Vampires can't drain a skull with no soul left to steal, 
 I'll tag along automatically when you say the word, and I've got a fresh batch of voiced wisecracks to make your travels slightly less miserable. You're welcome! -----
 
