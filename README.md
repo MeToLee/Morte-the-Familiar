@@ -1,11 +1,12 @@
-# Morte the Familiar & Animal Companions (v1.4)
+Morte the Familiar & Animal Companions (v1.5)
+=============================================
 
-This fan made mod that brings Morte from Planescape: Torment to the Enhanced
-Edition games as a Familiar, with optional party familiars and an
-optional wolf animal companion.
+Fan made mod that brings Morte from Planescape: Torment to the Enhanced Edition
+games as a Familiar, plus optional party familiars, wolf companions, and an
+enemy-multiplier option inspired by The Horde.
 
-Supported Games
----------------
+Games
+-----
 - Baldur's Gate: Enhanced Edition (BG:EE)
 - Siege of Dragonspear (SoD)
 - Baldur's Gate II: Enhanced Edition (BG2:EE)
@@ -13,108 +14,60 @@ Supported Games
 - Enhanced Edition Trilogy (EET)
 - Icewind Dale: Enhanced Edition (IWD:EE)
 
-(Classic versions are not tested.)
+Classic versions are not tested.
 
-Installation
-------------
-Extract the archive into your game directory so that `b-morte` and
-`setup-b-morte.exe` sit next to `chitin.key`, then run `setup-b-morte.exe`.
+Install
+-------
+Extract the zip into your game folder so b-morte and setup-b-morte.exe sit next
+to chitin.key, then run setup-b-morte.exe.
 
-The installer asks 2 questions:
+To uninstall everything later, run setup-b-morte.exe --uninstall.
 
-1. Who can have a Familiar?
-   (Only Player1 gets Morte; other party members get regular familiars.)
-   - Player only (Recommended)
-   - Player and Mage Classes (Dual and Multi Classes included)
-   - Everyone
+If you use combat mods (like SCS, Tactics, or Ascension), install this mod
+after them (including EET mods like IWD2inEET and NWNforBG) so extra
+enemies inherit their changes.
 
-   Skipping this prompt lets you install only the Animal Companion component.
+What's in the installer
+-----------------------
+1. Familiars
+   You always get Morte if you install this part. Choose whether only you get a
+   familiar, you and mage classes, or everyone in your party.
 
-2. Who can have an Animal Companion?
-   - Player only (Recommended)
-   - Player and Rangers & Druids (Dual and Multi Classes included)
-   - Everyone
+2. Animal Companions (Wolves)
+   Works with Morte or on its own. Choose whether only you get a wolf, you and
+   rangers/druids, or everyone in your party. You can pick your wolf's look and
+   name when you first call it, and it grows stronger as you level up.
 
-To uninstall all installed components at once, run:
-  setup-b-morte.exe --uninstall
+3. More Enemies (The Horde)
+   Skip this prompt to leave enemy counts alone. Recommended for larger
+   SadoEE parties (7-32 members).
+   - Pick Select by type to set 1x, 2x, 3x, 5x, or 10x separately for:
+       * Regular enemies (bandits, orcs, beasts, basic undead, lesser golems)
+       * Casters (mages, clerics, druids, shamans, bards, sorcerers)
+       * High-Threat enemies (beholders, mind flayers, liches, higher demons,
+         vampires, Iron & Adamantite Golems)
+       * Dragons (dragons and wyrms)
+     Or pick All enemies 2x / 3x / 5x / 10x to scale everything at once.
+   - Then choose duplicate XP: Normal (100%), 75%, Half (50%), Quarter (25%), or
+     No XP (0%).
 
-Features
---------
-Morte (Player1 Familiar)
-- Scales with Player1 from level 1 to 40, including traps, spellbook abilities,
-  and Morte's Chomperang (returning dagger).
-- Uses Morte's voice lines, ambient comments, area talks, party banters, and
-  boss reactions across BG:EE, SoD, BG2:EE, ToB, EET, and IWD:EE.
-- Carries Essence of Not Dying (restores 25 HP, recharges on rest).
-- Plays dead when dropped near 0 HP during combat and gets back up once the
-  fight ends.
-- Can be packed away, talked to, and set to follow automatically.
+Notes on extra enemies & loot
+-----------------------------
+Only unnamed, dialogue-free enemies are added, so quests, merchants, and
+story characters stay safe. Extras are pulled from matching enemies of the
+same race and strength across every installed game and mod (so a Smoke Mephit
+brings other mephits, a Goblin brings goblin fighters/archers/shamans, etc.).
+Originals keep all of their normal loot. On extras, quest items, keys, books,
+dragon drops, and unique/valuable items (1,000+ gp, including Cromwell/Cespenar
+parts) are locked—while plain +1..+6 weapons/armor and Ring/Cloak/Amulet of
+Protection still drop.
 
-Regular Party Familiars (Optional, Player2-Player32)
-- Unlocked one companion at a time by talking to Morte ("Can you teach me anything?").
-  Custom/mod companions only reveal a fallback option when one is in the group.
-- Gives alignment-matched regular familiars without using Player1's familiar
-  slot or interfering with other familiar mods.
-- Call Familiar is usable at will and toggles pack/unpack anytime
-  (also recalls a dismissed or downed familiar).
-- Clean dialogue: Pet <familiar>, Follow me / Stay here, Nevermind.
-- Owner-only refusal (for example, the rabbit ignores you and hops away)
-  and Play Dead recovery after combat.
+If a fight feels too hard mid-run, just re-run setup-b-morte.exe, lower your
+numbers, and reload your save—extra enemies cleanly vanish on their own with
+no console commands needed.
 
-Animal Companion - Wolf (Optional)
-- Ask Morte to teach you or teach companions individually (custom/mod companions
-  show a fallback option when present; without Morte, newcomers learn automatically).
-- Choose one of seven wolves on first summon (permanent choice):
-    Ash    (Grey Wolf)
-    Frost  (White Winter Wolf)
-    Briar  (Dark Brown Vampiric Wolf)
-    Dusk   (Dark Grey Dread Wolf)
-    Shadow (Black Wolf)
-    Amber  (Light Brown Worg)
-    Timber (Brown Dire Wolf)
-- Uses standard wolf movement and combat sounds.
-- Carries three Bones (one in each quick slot, restores 25 HP,
-  1 charge each per rest).
-- Call Animal Companion is usable at will and toggles send/call anytime
-  (also revives/recalls a downed or dismissed wolf).
-- Clean dialogue: Pet <Name> (shows current level and stats),
-  Follow me / Stay here, Nevermind.
-- Includes auto-follow and Play Dead recovery after combat.
-
-Wolf Progression (Level 1 -> Level 40)
-- Starts at:  22 HP, AC 10, THAC0 20, 1 APR, saves 20, 0% resistances, +1 attacks
-- Level 40:  100 HP, AC  0, THAC0  0, 5/2 APR, saves 10, 25% all resistances,
-  +5 attacks (Bite, Claw, Headbutt)
-- Howl upgrades automatically as the wolf levels:
-    Howl I   (lvl  1-19, 1/day): Enemies -2 THAC0 and damage (30s).
-    Howl II  (lvl 20-34, 2/day): Enemies -3 THAC0/damage (30s) and Fear (12s,
-                                 Save vs. Spell). Allies get Vocalize, +1 AC,
-                                 and +1 to all saves (30s).
-    Howl III (lvl 35-40, 3/day): Enemies -4 THAC0/damage (30s) and Fear (18s,
-                                 Save vs. Spell at -2). Allies get Vocalize,
-                                 Free Action, Fear removal, +2 AC, +2 all saves,
-                                 and +10% physical resistance (30s).
-
-Compatibility Notes
--------------------
-- SadoEE (Player7-Player32): Supports expanded parties up to 32 members
-  (including portrait-slot swaps). Install this mod before SadoEE, as SadoEE
-  recommends installing itself last.
-- Other familiar mods: Player1's vanilla Find Familiar slot and vanilla FAM*.CRE
-  files are left untouched for party familiars and wolves, so other familiar
-  mods can be used alongside this mod.
-- IWD1_EET: Install Morte after IWD1_EET so his six Icewind Dale area talks
-  (Kuldahar, Dragon's Eye, Severed Hand, Lower Dorn's Deep, Lonelywood, and
-  Burial Isle) are added using the ID* area codes.
-- Ascension, Throne of Bhaal Revisited, and Wheels of Prophecy: No known
-  conflicts (each appends to BALDUR25 rather than overwriting it).
-- Always start a new game or test carefully after upgrading between major
-  versions.
-
-Credits & Contact
------------------
-Created by: MeToLee & MrEyes
-Support:    metintatari@gmail.com
-
-This is a fan-made mod. Planescape: Torment, Baldur's Gate, and Icewind Dale
-belong to their respective rights holders.
+Credits
+-------
+- Morte is from Planescape: Torment.
+- More Enemies is based on The Horde v1.2 by yowavegamer@gmail.com (thanks to
+  the Gibberlings3 community for their help on the original mod).
